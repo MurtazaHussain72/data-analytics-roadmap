@@ -1,51 +1,77 @@
-# 16-Week Data Analytics Learning Timeline
+# 24-Week Data Analytics Learning Timeline
 
-Use this as a guided sequence, not a rigid deadline. Aim for 2–3 focused hours on most study days. Extend a week when practice shows that foundations are not secure.
+A flexible sequence for building job-ready skills. Extend any module when exercises show that the fundamentals are not secure. Study one primary tool at a time.
 
-| Week | Focus | Main outcomes | Evidence |
+[![Roadmap Home](https://img.shields.io/badge/Back_to-Roadmap-0A7EA4?style=for-the-badge)](README.md) [![Projects](https://img.shields.io/badge/Project_Briefs-orange?style=for-the-badge)](projects/README.md)
+
+## Timeline
+
+| Week | Focus | Learning outcomes | Evidence |
 |---|---|---|---|
-| 1 | Excel | Tables, references, formulas, lookups, PivotTables | Workbook exercises |
-| 2 | SQL foundations | SELECT, WHERE, sorting, aggregates, CASE | Query practice |
-| 3 | SQL analysis | Joins, CTEs, subqueries, windows, views | 25–40 queries |
-| 4 | Statistics | Descriptive statistics, probability, sampling, inference | Concept sheet |
-| 5 | Python foundations | Types, conditions, loops, functions, collections | Small scripts |
-| 6 | Python for analysis | Files, exceptions, modules, notebooks, basic OOP | Analysis notebook |
-| 7 | NumPy and Pandas | Arrays, DataFrames, filtering, grouping, merging | Manipulation notebook |
-| 8 | Data cleaning | Types, missing values, duplicates, categories, outliers | Quality report |
-| 9 | EDA | Univariate, bivariate, multivariate analysis | EDA notebook |
-| 10 | Business analytics | KPIs, funnels, cohorts, segmentation, profitability | Business brief |
-| 11 | Power BI | Power Query, relationships, star schema, report design | Model/report draft |
-| 12 | DAX | Measures, CALCULATE, filter context, time intelligence | Multi-page dashboard |
-| 13 | Visualization | Chart selection, visual hierarchy, accessibility, storytelling | Improved dashboard |
-| 14 | Projects | Polish spreadsheet and SQL case studies | Two case studies |
-| 15 | Projects | Python, EDA, Power BI and business cases | Three case studies |
-| 16 | Career | Resume, GitHub, interview practice, applications | Portfolio review |
+| 1 | Excel foundations | Workbook structure, tables, references, sorting/filtering | Structured workbook |
+| 2 | Excel formulas | Logical, conditional, lookup, text and date functions | Formula exercises |
+| 3 | Excel analysis | PivotTables, charts, dashboard, Power Query basics | Excel mini project |
+| 4 | Excel advanced/revision | What-if analysis, reconciliation, interview test | Completed Excel case |
+| 5 | SQL foundations | SELECT, WHERE, sorting, CASE, NULL | 15–20 queries |
+| 6 | SQL aggregation | GROUP BY, HAVING, conditional aggregation, functions | Business summaries |
+| 7 | SQL joins | Keys, joins, subqueries, CTEs, validation | Multi-table analysis |
+| 8 | SQL advanced | Windows, views, performance basics, case studies | SQL case project |
+| 9 | Statistics foundations | Data types, descriptive statistics, distributions | Statistics notebook |
+| 10 | Statistics applied | Probability, sampling, CLT, intervals, tests, regression | Applied case exercises |
+| 11 | Python foundations | Types, control flow, data structures, functions | Small scripts |
+| 12 | Python applied | OOP basics, files, exceptions, APIs, automation | Reusable script |
+| 13 | NumPy | Arrays, indexing, broadcasting, axis and vectorization | NumPy notebook |
+| 14 | Pandas foundations | Import, inspect, select, filter, transform | Data manipulation notebook |
+| 15 | Pandas advanced | Groupby, merge, reshape, dates, performance | Analysis notebook |
+| 16 | Data cleaning | Quality profiling, missingness, duplicates, outliers | Quality report |
+| 17 | EDA | Univariate, bivariate, multivariate and feature engineering | EDA case study |
+| 18 | Business analytics | KPIs, profitability, customer and operational metrics | Business brief |
+| 19 | Power Query | Connect, clean, merge, append and refresh | Repeatable data prep |
+| 20 | Power BI modelling | Fact/dimension, star schema, relationships | Semantic model |
+| 21 | DAX | Context, CALCULATE, iterators, time intelligence | Measure library |
+| 22 | Reporting | Dashboard UX, drill-through, RLS, validation | Multi-page dashboard |
+| 23 | Visualization and projects | Storytelling and polish 2–3 case studies | Portfolio projects |
+| 24 | Career preparation | Resume, GitHub, mock interviews and applications | Portfolio review |
 
 ## Suggested daily routine
-- 20 minutes: revise previous concepts.
-- 45–60 minutes: learn one focused concept.
+- 15–20 minutes: revise previous concepts.
+- 40–60 minutes: learn one concept deeply.
 - 45–60 minutes: solve exercises independently.
-- 20–30 minutes: write notes, explain findings, and commit useful work.
+- 20–30 minutes: document learning and explain it aloud.
+- Take breaks; consistency matters more than an unrealistic daily target.
+
+## Module exit criteria
+Do not move forward only because the week ended. Move forward when you can:
+1. Explain the concept without reading.
+2. Solve a new exercise without following a tutorial.
+3. Identify and correct a common mistake.
+4. Apply the skill to a business question.
+5. Document the result and its limitations.
 
 ## Milestones
-**Week 4:** manipulate tabular data in Excel, answer business questions with SQL, and explain basic statistical summaries.
+- **After Excel:** build a refreshable sales report and explain key formulas.
+- **After SQL:** query multiple related tables and solve analytical questions.
+- **After Statistics:** interpret distributions, uncertainty and test results.
+- **After Python/Pandas:** create a reproducible cleaning and analysis notebook.
+- **After Power BI:** build a validated model and multi-page report.
+- **After portfolio:** present a project from business problem to recommendation.
 
-**Week 8:** write basic Python analysis, use Pandas for common operations, and clean a dataset with documented rules.
-
-**Week 12:** build a sound Power BI model, write core DAX measures, and explain filter context.
-
-**Week 16:** have at least five documented projects, a focused resume, a readable GitHub portfolio, and the ability to present a project from problem to recommendation.
+## Weekly reflection
+- What can I now do without a tutorial?
+- Which mistakes did I repeat?
+- Can I explain one concept in plain language?
+- What did I validate?
+- What evidence did I publish?
+- What needs more practice?
 
 ## Progress tracker
-- [ ] Weeks 1–4: Excel, SQL and statistics
-- [ ] Weeks 5–8: Python, NumPy, Pandas and data quality
-- [ ] Weeks 9–12: EDA, business analytics, Power BI and DAX
-- [ ] Week 13: Visualization and storytelling
-- [ ] Weeks 14–16: Projects and career preparation
-
-## Weekly review
-1. What can I now do without a tutorial?
-2. Which mistakes did I repeat?
-3. Can I explain one concept in plain language?
-4. What evidence did I publish?
-5. What needs another practice session?
+- [ ] Excel complete
+- [ ] SQL complete
+- [ ] Statistics complete
+- [ ] Python complete
+- [ ] NumPy and Pandas complete
+- [ ] Data Cleaning and EDA complete
+- [ ] Business Analytics complete
+- [ ] Power Query and Power BI modelling complete
+- [ ] DAX and dashboard design complete
+- [ ] Portfolio and interview preparation complete
